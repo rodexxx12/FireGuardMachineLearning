@@ -1,0 +1,26 @@
+# Virtual environment 
+venv/ 
+.env/ 
+ECHO is on.
+# Python cache 
+__pycache__/ 
+*.pyc 
+*.pyo 
+*.pyd 
+ECHO is on.
+# IDE files 
+.vscode/ 
+.idea/ 
+*.swp 
+*.swo 
+ECHO is on.
+# OS files 
+.DS_Store 
+Thumbs.db 
+ECHO is on.
+# Logs 
+*.log 
+ECHO is on.
+# Database 
+*.db 
+*.sqlite3 
